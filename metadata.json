@@ -1,0 +1,6 @@
+{
+  "name": "Mock Survey AI Assistant",
+  "description": "Joint Commission ambulatory mock survey application for healthcare quality, patient safety, and accreditation compliance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
